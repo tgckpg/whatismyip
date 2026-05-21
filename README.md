@@ -41,3 +41,7 @@ spec:
       port: 80
       targetPort: 8080
 ```
+
+MIT License
+
+(Just do whatever you want. I don't think I can even license 10 lines of code)
